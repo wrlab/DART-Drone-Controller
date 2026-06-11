@@ -23,7 +23,9 @@
 An iPad controller app for UAVs (DJI) for our indoor autonomous scanning pipeline.
 It receives **current pose** and **goal pose** from an external mapping/planning stack, computes control commands, and drives the drone accordingly.  
 
-This repository is part of the **SkyMapper** open-source / open mechanical design project.
+This repository is part of the **DART** open-source / open mechanical design project.
+
+*Original code by [She456](https://github.com/She456).*
 
 ---
 
@@ -57,7 +59,7 @@ _Not affiliated with or endorsed by DJI._
    
 2. **Clone**
    ```bash
-   git clone https://github.com/She456/Drone-Controller.git
+   git clone https://github.com/wrlab/DART-Drone-Controller.git
    cd Drone-Controller
    ```
 
