@@ -1,0 +1,6 @@
+module Pods_DJISDKSwiftDemo {
+  umbrella header "Pods-DJISDKSwiftDemo-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,46 @@
+PODS:
+  - CDJoystick (1.1.0)
+  - DGCharts (5.1.0):
+    - DGCharts/Core (= 5.1.0)
+  - DGCharts/Core (5.1.0)
+  - DJI-SDK-iOS (4.16.2)
+  - DJIFlySafeDatabaseResource (01.00.01.18)
+  - DJIWidget (1.6.8)
+  - ObjectMapper (4.2.0)
+  - RBSManager (0.4):
+    - ObjectMapper (~> 4.2)
+    - Starscream (~> 3.1.1)
+  - Starscream (3.1.1)
+
+DEPENDENCIES:
+  - CDJoystick
+  - DGCharts
+  - DJI-SDK-iOS (~> 4.15)
+  - DJIFlySafeDatabaseResource (~> 01.00.01.18)
+  - DJIWidget (~> 1.6.5)
+  - RBSManager
+
+SPEC REPOS:
+  trunk:
+    - CDJoystick
+    - DGCharts
+    - DJI-SDK-iOS
+    - DJIFlySafeDatabaseResource
+    - DJIWidget
+    - ObjectMapper
+    - RBSManager
+    - Starscream
+
+SPEC CHECKSUMS:
+  CDJoystick: 5563edf7dbc276cfec6f4606ee2a5b63ee54a15e
+  DGCharts: 1c6daf585b6cfc78807af44ea690d357c410627f
+  DJI-SDK-iOS: 44308a021c3b95a912be52c4e7a8e0a27e5434f5
+  DJIFlySafeDatabaseResource: 400e1856340042bd6943e53c2d4b374ac8409702
+  DJIWidget: 9d92abb52888cd6296717c93feacd8a703bf678a
+  ObjectMapper: 1eb41f610210777375fa806bf161dc39fb832b81
+  RBSManager: e1b866d98e5da7a2da1a6195f01441a4d6c900e3
+  Starscream: 4bb2f9942274833f7b4d296a55504dcfc7edb7b0
+
+PODFILE CHECKSUM: 2ca07b11995cacf818e51f30bd356ccaf340164b
+
+COCOAPODS: 1.12.1
