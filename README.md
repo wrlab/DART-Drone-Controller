@@ -60,7 +60,7 @@ _Not affiliated with or endorsed by DJI._
 2. **Clone**
    ```bash
    git clone https://github.com/wrlab/DART-Drone-Controller.git
-   cd Drone-Controller
+   cd DART-Drone-Controller
    ```
 
 3. **Install dependencies (CocoaPods)**
