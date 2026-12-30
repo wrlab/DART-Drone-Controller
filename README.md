@@ -66,7 +66,7 @@ _Not affiliated with or endorsed by DJI._
 3. **Install dependencies (CocoaPods)**
    ```bash
    pod install
-   open DroneController.xcworkspace
+   open DJISDKSwiftDemo.xcworkspace
 
 ---
 
